@@ -1,0 +1,78 @@
+# ── Environment & Secrets ──────────────────────────────────────────
+.env
+*.env
+.env.*
+
+# ── Python ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+wheels/
+*.whl
+.installed.cfg
+lib/
+lib64/
+parts/
+sdist/
+var/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Virtual environment ─────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ── FAISS / Vector DB ─────────────────────────────────────────────
+# (kept per-video inside data/videos/<id>/vector_db — tracked via .gitkeep)
+vector_db/
+
+# ── Jupyter ────────────────────────────────────────────────────────
+.ipynb_checkpoints
+*.ipynb
+
+# ── Data — keep folder structure but skip large/generated files ────
+data/videos/*/transcript.txt
+data/videos/*/notes.txt
+data/videos/*/vector_db/
+
+# Keep the folder skeletons
+!data/.gitkeep
+!data/videos/.gitkeep
+!data/transcripts/.gitkeep
+!data/notes/.gitkeep
+!data/vector_db/.gitkeep
+
+# ── OS ─────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── IDE / Editor ───────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Misc ───────────────────────────────────────────────────────────
+*.log
+*.tmp
+temp/
